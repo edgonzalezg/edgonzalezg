@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="160" viewBox="0 0 680 160" role="img" aria-label="Profile pulse">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c0a09"/>
+      <stop offset="100%" stop-color="#1c1410"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="160" rx="12" fill="url(#bg)" stroke="#3f2e24"/>
+  <text x="28" y="36" fill="#f54900" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">SALDA / PROFILE PULSE</text>
+  <circle cx="640" cy="30" r="7" fill="#22c55e"/>
+  <text x="28" y="68" fill="#f4eee8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">ONLINE</text>
+  <text x="28" y="96" fill="#d6c4b4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">2026-12-09 00:21 CST - {"status":"ok"}</text>
+  <text x="28" y="124" fill="#a89888" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Ship the demo path first; polish rides along.</text>
+</svg>
