@@ -27,11 +27,11 @@ Go · Python · TypeScript · Node.js · NestJS · Java · Spring Boot · GraphQ
 ### Latest writing
 
 <!--WRITING:START-->
+- [A portfolio that reads like a terminal](https://www.edggdev.cloud/en/blog/a-portfolio-that-reads-like-a-terminal/)
 - [Kaleido: many tables instead of one plaza](https://www.edggdev.cloud/en/blog/kaleido-a-network-of-communities/)
 - [Moving on is a two-way street](https://www.edggdev.cloud/en/blog/moving-on-is-a-two-way-street/)
 - [Why I moved my GitHub account](https://www.edggdev.cloud/en/blog/why-i-moved-github-accounts/)
 - [The Socialler years](https://www.edggdev.cloud/en/blog/the-socialler-years/)
-- [Models shipped faster than the product](https://www.edggdev.cloud/en/blog/models-shipped-faster-than-the-product/)
 <!--WRITING:END-->
 
 ### This week in code
