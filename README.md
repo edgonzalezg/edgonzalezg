@@ -1,26 +1,35 @@
 ## Eduardo González
 
-Senior software engineer based in Mexico City. I design and build systems end to end — backend services, data models, web clients, and developer tooling — with an emphasis on clear architecture and operational discipline.
+**Senior Backend Engineer** · Guanajuato, Mexico · Remote · Open to senior roles
 
-### Recent work
+I build systems end to end: the backend, the web app and the mobile apps on one contract. Six years shipping Go, Python and Node.js services, and the GraphQL and REST APIs behind web, iOS and Android clients.
 
-**[Salda](https://github.com/edgonzalezg/salda)** — Hackathon México 2026. Split, net, and collect payments over CoDi through [pey](https://pey.build): live rooms, QR, push notifications, and payment links. No card-terminal fees and no fund custody. Live demo: [salda.edggdev.cloud](https://salda.edggdev.cloud).
+### Selected work
 
-### Focus
+- **Socialler**: backend of a social network for 4,500 users, 18 microservices behind one GraphQL API, OIDC identity, Terraform on AWS. Deploys went from 20 to 2 minutes.
+- **RealtyCandy**: an MCP server that exposes MLS search and broker actions to AI agents.
+- **Fital**: custody wallet for asset tokenization on NestJS and Solana, with machine-to-machine auth between services.
+- **[Salda](https://github.com/edgonzalezg/salda)**: Hackathon México 2026. Split, net and collect payments over CoDi, with live rooms, QR and payment links. [Demo](https://salda.edggdev.cloud).
 
-- Backend services with hexagonal and clean architecture
-- Developer tooling: CLIs, TUIs, and reproducible workspaces
-- Full-stack TypeScript with a shared, type-safe data layer
-- Delivery discipline: Docker, CI, and production operations
+Case studies: [edggdev.cloud/en/projects](https://www.edggdev.cloud/en/projects)
+
+### Open source
+
+- **[PentQuiver](https://github.com/edglz/pentquiver)**: 2,800+ pentesting commands as a TUI, a CLI, an HTTP API and an MCP server, from one core.
+- **[ccswitch](https://github.com/edglz/ccswitch)**: switch Claude Code between accounts from a terminal UI, with usage per account.
+- **[Portscout](https://github.com/edglz/portscout)**: a terminal UI for nmap.
+- **[Vigil](https://github.com/edgonzalezg/vigil)**: a macOS menu bar app that keeps your Mac awake.
 
 ### Stack
 
-TypeScript · Go · Python · C# · C++ · Node.js · NestJS · Next.js · React · Astro · Prisma · SQL · Docker · Kubernetes
+Go · Python · TypeScript · Node.js · NestJS · Java · Spring Boot · GraphQL · PostgreSQL · Redis · Docker · Kubernetes · Terraform · AWS · React · Next.js · Flutter · React Native
 
 ### This week in code
 
 ![Languages over the last 7 days](https://wakatime.com/share/@edgzxdev/ed6f0aa1-979b-4653-be6f-2ccabc2f0fa0.svg)
 
-### Links
+### CV and links
 
-[Website](https://edggdev.cloud) · [Salda](https://github.com/edgonzalezg/salda)
+CV: [Backend](https://www.edggdev.cloud/cv/backend-en.pdf) · [Full-Stack](https://www.edggdev.cloud/cv/fullstack-en.pdf) · [Mobile](https://www.edggdev.cloud/cv/mobile-en.pdf)
+
+[Website](https://www.edggdev.cloud) · [LinkedIn](https://www.linkedin.com/in/edglz-dev) · [Email](mailto:hi@edggdev.cloud)
