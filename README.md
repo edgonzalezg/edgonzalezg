@@ -17,6 +17,11 @@ Senior software engineer based in Mexico City. I design and build systems end to
 
 TypeScript · Go · Python · C# · C++ · Node.js · NestJS · Next.js · React · Astro · Prisma · SQL · Docker · Kubernetes
 
+### This week in code
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
 ### Links
 
 [Website](https://edggdev.cloud) · [Salda](https://github.com/edgonzalezg/salda)
