@@ -19,8 +19,7 @@ TypeScript · Go · Python · C# · C++ · Node.js · NestJS · Next.js · React
 
 ### This week in code
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+![Languages over the last 7 days](https://wakatime.com/share/@edgzxdev/ed6f0aa1-979b-4653-be6f-2ccabc2f0fa0.svg)
 
 ### Links
 
