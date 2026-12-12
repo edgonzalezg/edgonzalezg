@@ -24,6 +24,16 @@ Case studies: [edggdev.cloud/en/projects](https://www.edggdev.cloud/en/projects)
 
 Go · Python · TypeScript · Node.js · NestJS · Java · Spring Boot · GraphQL · PostgreSQL · Redis · Docker · Kubernetes · Terraform · AWS · React · Next.js · Flutter · React Native
 
+### Latest writing
+
+<!--WRITING:START-->
+- [Kaleido: many tables instead of one plaza](https://www.edggdev.cloud/en/blog/kaleido-a-network-of-communities/)
+- [Moving on is a two-way street](https://www.edggdev.cloud/en/blog/moving-on-is-a-two-way-street/)
+- [Why I moved my GitHub account](https://www.edggdev.cloud/en/blog/why-i-moved-github-accounts/)
+- [The Socialler years](https://www.edggdev.cloud/en/blog/the-socialler-years/)
+- [Models shipped faster than the product](https://www.edggdev.cloud/en/blog/models-shipped-faster-than-the-product/)
+<!--WRITING:END-->
+
 ### This week in code
 
 ![Languages over the last 7 days](https://wakatime.com/share/@edgzxdev/ed6f0aa1-979b-4653-be6f-2ccabc2f0fa0.svg)
