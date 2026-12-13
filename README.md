@@ -15,6 +15,7 @@ Case studies: [edggdev.cloud/en/projects](https://www.edggdev.cloud/en/projects)
 
 ### Open source
 
+- **[Talo](https://github.com/edgonzalezg/talo)**: a multi-tenant SaaS dashboard on Next.js 16 and React 19, with eight themes written in YAML. [Demo](https://talo.edggdev.cloud).
 - **[PentQuiver](https://github.com/edglz/pentquiver)**: 2,800+ pentesting commands as a TUI, a CLI, an HTTP API and an MCP server, from one core.
 - **[ccswitch](https://github.com/edglz/ccswitch)**: switch Claude Code between accounts from a terminal UI, with usage per account.
 - **[Portscout](https://github.com/edglz/portscout)**: a terminal UI for nmap.
