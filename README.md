@@ -6,7 +6,7 @@ I build systems end to end: the backend, the web app and the mobile apps on one 
 
 ### Selected work
 
-- **Socialler**: backend of a social network for 4,500 users, 18 microservices behind one GraphQL API, OIDC identity, Terraform on AWS. Deploys went from 20 to 2 minutes.
+- **P3 Group**: websites for Vidanta on Next.js and Contentstack, and ticket sales inside its members booking engine on Laravel and Vue.
 - **RealtyCandy**: an MCP server that exposes MLS search and broker actions to AI agents.
 - **Fital**: custody wallet for asset tokenization on NestJS and Solana, with machine-to-machine auth between services.
 - **[Salda](https://github.com/edgonzalezg/salda)**: Hackathon México 2026. Split, net and collect payments over CoDi, with live rooms, QR and payment links. [Demo](https://salda.edggdev.cloud).
@@ -31,7 +31,6 @@ Go · Python · TypeScript · Node.js · NestJS · Java · Spring Boot · GraphQ
 - [Talo: an open source SaaS dashboard](https://www.edggdev.cloud/en/blog/talo-an-open-source-saas-dashboard/)
 - [A portfolio that reads like a terminal](https://www.edggdev.cloud/en/blog/a-portfolio-that-reads-like-a-terminal/)
 - [Kaleido: many tables instead of one plaza](https://www.edggdev.cloud/en/blog/kaleido-a-network-of-communities/)
-- [Moving on is a two-way street](https://www.edggdev.cloud/en/blog/moving-on-is-a-two-way-street/)
 - [Why I moved my GitHub account](https://www.edggdev.cloud/en/blog/why-i-moved-github-accounts/)
 <!--WRITING:END-->
 
