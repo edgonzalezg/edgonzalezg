@@ -29,9 +29,9 @@ Go · Python · TypeScript · Node.js · NestJS · Java · Spring Boot · GraphQ
 
 <!--WRITING:START-->
 - [Talo: an open source SaaS dashboard](https://www.edggdev.cloud/en/blog/talo-an-open-source-saas-dashboard/)
-- [A portfolio that reads like a terminal](https://www.edggdev.cloud/en/blog/a-portfolio-that-reads-like-a-terminal/)
 - [Kaleido: many tables instead of one plaza](https://www.edggdev.cloud/en/blog/kaleido-a-network-of-communities/)
-- [Why I moved my GitHub account](https://www.edggdev.cloud/en/blog/why-i-moved-github-accounts/)
+- [Models shipped faster than the product](https://www.edggdev.cloud/en/blog/models-shipped-faster-than-the-product/)
+- [The year the stack grew a loop](https://www.edggdev.cloud/en/blog/the-year-the-stack-grew-a-loop/)
 <!--WRITING:END-->
 
 ### This week in code
