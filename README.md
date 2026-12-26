@@ -8,7 +8,7 @@ I build systems end to end: the backend, the web app and the mobile apps on one 
 
 ## Selected work
 
-- **P3 Group**: websites for Vidanta, and ticket sales inside its members booking engine. *Next.js, Contentstack, Laravel, Vue*
+- **P3 Group** (current job): I build the Vidanta websites, and ticket sales inside its members booking engine. *Next.js, Contentstack, Laravel, Vue*
 - **RealtyCandy**: an MCP server that exposes MLS search and broker actions to AI agents.
 - **Fital**: a custody wallet for asset tokenization, with machine-to-machine auth between services. *NestJS, Solana*
 
