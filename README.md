@@ -32,11 +32,11 @@ I build systems end to end: the backend, the web app and the mobile apps on one 
 ## Latest writing
 
 <!--WRITING:START-->
+- [Kaleido: your Mac, one sentence away](https://www.edggdev.cloud/en/blog/kaleido-your-mac-one-sentence-away/)
 - [What I want to build now](https://www.edggdev.cloud/en/blog/lo-que-quiero-construir-ahora/)
 - [Closing a chapter and letting the wind do its part](https://www.edggdev.cloud/en/blog/cerrar-ciclos-y-dejar-que-el-viento-haga-su-parte/)
 - [Talo: an open source SaaS dashboard](https://www.edggdev.cloud/en/blog/talo-an-open-source-saas-dashboard/)
 - [Kaleido: many tables instead of one plaza](https://www.edggdev.cloud/en/blog/kaleido-a-network-of-communities/)
-- [Models shipped faster than the product](https://www.edggdev.cloud/en/blog/models-shipped-faster-than-the-product/)
 <!--WRITING:END-->
 
 ## Résumé
