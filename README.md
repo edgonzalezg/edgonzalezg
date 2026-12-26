@@ -1,6 +1,6 @@
 ## Eduardo González
 
-**Senior Backend Engineer** · Guanajuato, Mexico · Remote · Open to senior roles
+**Senior Backend Engineer** · Guanajuato, Mexico · Remote
 
 I build systems end to end: the backend, the web app and the mobile apps on one contract. Six years shipping Go, Python and Node.js services, and the GraphQL and REST APIs behind web, iOS and Android clients.
 
@@ -34,11 +34,7 @@ Go · Python · TypeScript · Node.js · NestJS · Java · Spring Boot · GraphQ
 - [The year the stack grew a loop](https://www.edggdev.cloud/en/blog/the-year-the-stack-grew-a-loop/)
 <!--WRITING:END-->
 
-### This week in code
-
-![Languages over the last 7 days](https://wakatime.com/share/@edgzxdev/ed6f0aa1-979b-4653-be6f-2ccabc2f0fa0.svg)
-
-### CV and links
+### CV and contact
 
 CV: [Backend](https://www.edggdev.cloud/cv/backend-en.pdf) · [Full-Stack](https://www.edggdev.cloud/cv/fullstack-en.pdf) · [Mobile](https://www.edggdev.cloud/cv/mobile-en.pdf)
 
