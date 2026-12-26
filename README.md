@@ -14,6 +14,7 @@ I build systems end to end: the backend, the web app and the mobile apps on one 
 
 ## Projects
 
+- **[Kaleido](https://github.com/Hey-Kaleido/kaleido)**: an assistant at the top of your Mac's screen. Ask by voice or keyboard, in English or Spanish, and it waits for your yes. Open source. *Rust, SwiftUI* · [Website](https://heykaleido.com)
 - **[Talo](https://github.com/edgonzalezg/talo)**: a multi-tenant SaaS dashboard with eight themes written in YAML. *Next.js, React* · [Demo](https://talo.edggdev.cloud)
 - **[Salda](https://github.com/edgonzalezg/salda)**: splits, nets and collects payments over CoDi in live rooms. Hackathon México 2026. *FastAPI, Astro, React, NATS*
 - **[Vigil](https://github.com/edgonzalezg/vigil)**: a menu bar app that keeps your Mac awake. *SwiftUI*
